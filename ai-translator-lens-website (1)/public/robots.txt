@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ai-translator-lens.example.com/sitemap.xml
+
+# AI-Powered Universal Translator Lens
+# Future Communication Technology
+# Iqra University Project
